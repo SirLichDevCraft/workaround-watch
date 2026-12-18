@@ -1,0 +1,3 @@
+interface:
+  display_name: "Workaround Watch"
+  short_description: "Check whether upstream fixes have shipped"
